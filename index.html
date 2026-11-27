@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>POA PRA TI</title>
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+	<header>
+		<a href="index.html" class="logo">
+			<i class="fa-solid fa-location-dot"></i>
+			POA PRA TI
+		</a>
+		<nav>
+			<a href="index.html">Início</a>
+			<a href="#categorias">Lugares</a>
+			<a href="#agenda">Eventos</a>
+		</nav>
+	</header>
+	<main>
+		<section class="inicio" id="sobre">
+			<div class="inicio-texto">
+				<p class="destaque">DESCUBRA SUA CIDADE!</p>
+				<h1>Encontre lugares e <br> experiências incríveis <br>em Porto Alegre.</h1>
+				<a href="#categorias" class="botao">Explore a sua cidade!</a>
+			</div>
+			<div class="inicio-imagem">
+				<img src="img/centrohistórico.avif" alt="Festival de música">
+			</div>
+		</section>
+		<section class="categorias" id="categorias">
+			<h2>ESCOLHA SEU DESTINO</h2>
+			<div class="categoria-lista">
+				<a href="#gastronomia" class="categoria">
+					<i class="fa-solid fa-utensils"></i>
+					<span>GASTRONOMIA</span>
+				</a>
+				<a href="#festas" class="categoria">
+					<i class="fa-solid fa-champagne-glasses"></i>
+					<span>FESTAS</span>
+				</a>
+				<a href="#experiencias" class="categoria">
+					<i class="fa-solid fa-wine-glass"></i>
+					<span>EXPERIÊNCIAS</span>
+				</a>
+				<a href="#passeios" class="categoria">
+					<i class="fa-solid fa-camera"></i>
+					<span>PASSEIOS</span>
+				</a>
+			</div>
+		</section>
+		<section class="destaques">
+			<article class="destaque-card" id="gastronomia">
+				<img src="img/gastronomia.jpg" alt="Restaurante">
+				<h3>LUGARES PARA JANTAR</h3>
+				<p>Restaurantes diferentes</p>
+			</article>
+			<article class="destaque-card" id="festas">
+				<img src="img/festaseeventos.jpg" alt="Teatro">
+				<h3>FESTAS E EVENTOS</h3>
+				<p>Veja onde acontece.</p>
+			</article>
+			<article class="destaque-card" id="experiencias">
+				<img src="img/experiencia.jpg" alt="Beira Rio">
+				<h3>CONHEÇA!</h3>
+				<p>Descubra novos lugares!</p>
+			</article>
+		</section>
+		<section class="agenda" id="agenda">
+			<h2>CONFIRA SUA AGENDA!</h2>
+			<div class="pesquisa-container">
+				<i class="fa-solid fa-magnifying-glass"></i>
+				<input type="text" id="pesquisa" placeholder="Pesquisar evento...">
+			</div>
+			<div class="agenda-evento">
+				<div class="agenda-info">
+					<i class="fa-regular fa-calendar-days icone"></i>
+					<div>
+						<h3>Evento marcado para dezembro</h3>
+						<p>Rap In Cena • 12 e 13/12/2026</p>
+					</div>
+				</div>
+				<a href="rapincena.html" class="botao-agenda">Ver evento</a>
+			</div>
+			<div class="agenda-evento">
+				<div class="agenda-info">
+					<i class="fa-regular fa-calendar-days icone"></i>
+					<div>
+						<h3>Evento marcado para janeiro</h3>
+						<p>Planeta Atlântida • 29 e 30/01/2027</p>
+					</div>
+				</div>
+				<a href="planeta.html" class="botao-agenda">Ver evento</a>
+			</div>
+			<p id="semResultado">Nenhum evento encontrado.</p>
+		</section>
+	</main>
+	<footer>
+		<div class="redes">
+			<h2>CONFIRA NOSSAS REDES!</h2>
+			<p>
+				<i class="fa-brands fa-instagram"></i>
+				@poaprati
+			</p>
+			<p>
+				<i class="fa-brands fa-tiktok"></i>
+				@poaprati
+			</p>
+			<p>
+				<i class="fa-brands fa-linkedin"></i>
+				@poaprati
+			</p>
+		</div>
+		<div class="rodape-links">
+			<a href="#sobre">SOBRE</a>
+			<span>|</span>
+			<a href="#agenda">MAIS INFORMAÇÕES</a>
+		</div>
+		<p class="copyright">© 2026 POA PRA TI</p>
+	</footer>
+	<script src="js/script.js"></script>
+</body>
+</html>
